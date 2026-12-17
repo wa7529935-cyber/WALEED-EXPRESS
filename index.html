@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WALEED EXPRESS | Parcel Delivery</title>
+  <meta name="description" content="Book and track food, clothing, electronics and other parcels with WALEED EXPRESS.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">W</span><span>WALEED <b>EXPRESS</b><small>PARCEL DELIVERY NETWORK</small></span></a>
+  <nav><a href="#services">Services</a><a href="#track">Track parcel</a><a href="#how">How it works</a></nav>
+  <a class="nav-cta" href="#book">Book a parcel</a>
+</header>
+<main>
+<section class="hero">
+  <div class="hero-copy">
+    <span class="eyebrow">YOUR PARCEL. OUR PRIORITY.</span>
+    <h1>Send anything.<br><em>Simply.</em></h1>
+    <p>Book local parcel deliveries for food, clothes, electronics and more. We aim to connect your booking with trusted delivery partners.</p>
+    <div class="hero-actions"><a class="btn primary" href="#book">Book a delivery <span>↗</span></a><a class="text-link" href="#track">Track a parcel →</a></div>
+    <div class="hero-note"><span class="dot"></span> Partner-based delivery network · Lahore launch area</div>
+  </div>
+  <div class="hero-art">
+    <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+    <div class="package"><div class="package-top"></div><div class="package-tape"></div><div class="package-label">W<br><small>EXPRESS</small></div></div>
+    <div class="floating-card card-one">📦 <span><b>Parcel booked</b><small>Ready for pickup</small></span></div>
+    <div class="floating-card card-two">✓ <span><b>Track your order</b><small>With your tracking ID</small></span></div>
+    <div class="art-caption">DELIVERY, MADE SIMPLE</div>
+  </div>
+</section>
+<section class="trust-strip"><span>FOOD PARCELS</span><i>✦</i><span>FASHION & CLOTHING</span><i>✦</i><span>DEVICES & ELECTRONICS</span><i>✦</i><span>EVERYDAY ITEMS</span></section>
+<section class="section" id="services">
+  <div class="section-heading"><div><span class="eyebrow">WHAT WE DELIVER</span><h2>One place for<br>every parcel.</h2></div><p>Choose a parcel category and share pickup and delivery details. Final availability and charges are confirmed before dispatch.</p></div>
+  <div class="service-grid">
+    <article class="service"><div class="service-icon">🍱</div><h3>Food parcels</h3><p>Meals, bakery items and packed food from shops or restaurants.</p></article>
+    <article class="service"><div class="service-icon">👕</div><h3>Clothes & fashion</h3><p>Clothing, shoes and everyday fashion parcels.</p></article>
+    <article class="service"><div class="service-icon">📱</div><h3>Devices & electronics</h3><p>Phones, accessories and carefully packed electronics.</p></article>
+    <article class="service"><div class="service-icon">📦</div><h3>Other parcels</h3><p>Documents, gifts and other permitted everyday items.</p></article>
+  </div>
+</section>
+<section class="booking-section" id="book">
+  <div class="booking-intro"><span class="eyebrow">START A DELIVERY</span><h2>Book your<br><em>parcel.</em></h2><p>Enter the details below. This demo creates a booking reference on this device. Live dispatch will be enabled after courier-partner integration.</p><div class="mini-points"><span>✓ Easy booking</span><span>✓ Tracking reference</span><span>✓ Partner-ready workflow</span></div></div>
+  <form id="bookingForm" class="booking-form">
+    <div class="form-title"><div><b>New parcel booking</b><small>All fields marked * are required</small></div><span class="step">01 / 01</span></div>
+    <div class="form-grid">
+      <label>Full name *<input name="name" required placeholder="Your name"></label>
+      <label>Phone number *<input name="phone" required inputmode="tel" placeholder="03XXXXXXXXX" pattern="[0-9+ -]{10,16}"></label>
+      <label>Parcel category *<select name="category" required><option value="">Choose category</option><option>Food</option><option>Clothes</option><option>Devices / Electronics</option><option>Other</option></select></label>
+      <label>Parcel size *<select name="size" required><option value="">Choose size</option><option>Small</option><option>Medium</option><option>Large</option></select></label>
+      <label class="wide">Pickup address *<input name="pickup" required placeholder="Full pickup address"></label>
+      <label class="wide">Delivery address *<input name="dropoff" required placeholder="Full delivery address"></label>
+      <label class="wide">Additional notes<textarea name="notes" rows="3" placeholder="Parcel details or pickup instructions"></textarea></label>
+    </div>
+    <p class="form-disclaimer">Do not submit cash, hazardous, illegal or prohibited items. Do not send fragile electronics without suitable protective packaging.</p>
+    <button class="btn primary full" type="submit">Create booking <span>↗</span></button>
+    <div id="bookingResult" class="result" aria-live="polite"></div>
+  </form>
+</section>
+<section class="track-section" id="track">
+  <div><span class="eyebrow">PARCEL STATUS</span><h2>Where is your<br><em>parcel?</em></h2><p>Enter the reference created when you booked on this browser.</p></div>
+  <form id="trackForm" class="track-form"><label for="trackingId">Tracking ID</label><div class="track-input"><input id="trackingId" placeholder="e.g. WEX-ABC123" required><button class="btn dark" type="submit">Track →</button></div><div id="trackResult" aria-live="polite"></div></form>
+</section>
+<section class="how-section" id="how">
+  <span class="eyebrow">SIMPLE PROCESS</span><h2>From booking to<br><em>delivery.</em></h2>
+  <div class="steps"><div><span>01</span><h3>Book online</h3><p>Customer enters parcel and address details.</p></div><div><span>02</span><h3>Confirm details</h3><p>Admin checks the request and confirms service and charges.</p></div><div><span>03</span><h3>Partner pickup</h3><p>After integration, the courier partner receives the dispatch request.</p></div><div><span>04</span><h3>Track delivery</h3><p>Customer checks the latest status using the tracking ID.</p></div></div>
+</section>
+<section class="partner-banner"><div><span class="eyebrow">GROW WITH US</span><h2>Delivery partners<br>welcome.</h2><p>WALEED EXPRESS is designed to work with courier and delivery partners. Partner availability, pricing, service areas and API access must be agreed directly with each company.</p></div><a class="btn light" href="mailto:partners@waleedexpress.example?subject=WALEED%20EXPRESS%20Partnership%20Enquiry">Partnership enquiry ↗</a></section>
+</main>
+<footer><a class="brand footer-brand" href="#"><span class="brand-mark">W</span><span>WALEED <b>EXPRESS</b><small>PARCEL DELIVERY NETWORK</small></span></a><p>© <span id="year"></span> WALEED EXPRESS. Independent booking platform concept.</p><small>Not affiliated with Foodpanda, Daraz, Amazon, TCS, Leopards or any courier company. Partner services are subject to approval.</small></footer>
+<script src="app.js"></script>
+</body>
+</html>
